@@ -1,0 +1,1 @@
+variants: [full, no_stability, no_budget, no_regularizers, single_resolution, uncoupled, fixed_levels, low_rank, ppo]

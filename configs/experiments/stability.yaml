@@ -1,0 +1,4 @@
+n_refs: [8, 16, 32, 64]
+deploy_sizes: [4, 8, 16, 32, 64, 128, 256, 512]
+contour_points_eval: 256
+perturbation: {relative: 0.1, decay_fraction: 0.05}

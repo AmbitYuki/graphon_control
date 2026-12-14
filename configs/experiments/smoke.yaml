@@ -1,0 +1,13 @@
+env: myriapod
+horizon: 40
+output: runs/smoke
+policy: {d_h: 8, layers: 2, enc_hidden: 8, dec_hidden: 8, embed_hidden: 8}
+train:
+  iterations: 5
+  n_ref: 4
+  contour_points: 16
+  log_every: 1
+  realloc_every: 3
+  mlmc: {n0: 8, max_levels: 2, samples: [8, 4, 2], morphs_per_level: 2}
+ppo: {iterations: 3, num_envs: 8, rollout_len: 8, epochs: 2, minibatch: 32}
+eval: {n_morphs: 3, seeds: 2}

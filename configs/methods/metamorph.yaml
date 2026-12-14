@@ -1,0 +1,11 @@
+method: metamorph
+arch: {hidden: 128, depth: 3, heads: 4}
+ppo:
+  iterations: 400
+  num_envs: 256
+  lr: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip: 0.2
+  epochs: 10
+  entropy_coef: 1.0e-3

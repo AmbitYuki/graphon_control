@@ -1,0 +1,8 @@
+env: formation3d
+output: runs/formation3d
+train:
+  n_ref: 27
+  mlmc:
+    n0: 27
+    max_levels: 1
+    samples: [128, 32]

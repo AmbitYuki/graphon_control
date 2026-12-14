@@ -1,0 +1,18 @@
+env: myriapod
+seed: 0
+output: runs/myriapod/graphon
+policy:
+  d_h: 128
+  layers: 3
+  embed_dim: 4
+train:
+  iterations: 6000
+  lr: 2.0e-3
+  lambda_c: 2.0
+  lambda_L: 0.5
+  n_ref: 16
+  mlmc:
+    n0: 8
+    max_levels: 2
+    samples: [256, 64, 16]
+    sigma: 0.05

@@ -1,0 +1,6 @@
+env: platoon
+output: runs/platoon
+train:
+  n_ref: 16
+policy:
+  kernel: radial

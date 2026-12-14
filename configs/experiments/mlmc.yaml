@@ -1,0 +1,5 @@
+levels: 4
+samples: 64
+sigma: 0.05
+epsilons: [0.4, 0.3, 0.2, 0.15, 0.1, 0.07, 0.05]
+q_values: [1, 2, 3]
