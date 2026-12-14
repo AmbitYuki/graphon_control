@@ -243,19 +243,3 @@ objective, training end to end, deployment and every evaluation module.
   options and are not executed by the tests.
 - Benchmark plants are surrogates built to satisfy the assumptions; they are not the original simulators.
 
-## Citation
-
-If you use this code, please cite the accompanying paper:
-
-```bibtex
-@article{graphon_control,
-  title   = {<paper title>},
-  author  = {<authors>},
-  journal = {<venue>},
-  year    = {<year>}
-}
-```
-
-## License
-
-Add a `LICENSE` file before publishing (MIT or Apache-2.0 are common choices for research code).
